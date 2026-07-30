@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Database
+db.sqlite3
+
+# Virtual environments
+venv/
+virt/
+.venv/
+
+# Environment variables
+.env
+*.env
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
